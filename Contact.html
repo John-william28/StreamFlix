@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Formulaire d'inscription</title>
+<script>
+
+    function verifierMajorite(event) {
+
+      event.preventDefault(); 
+
+      let dateNaissance = document.getElementById("dob").value;
+
+      if (!dateNaissance) {
+
+        alert("Veuillez entrer votre date de naissance.");
+
+        return;
+
+      }
+
+      let dob = new Date(dateNaissance);
+
+      let aujourdHui = new Date();
+
+      let age = aujourdHui.getFullYear() - dob.getFullYear();
+
+      let m = aujourdHui.getMonth() - dob.getMonth();
+
+      if (m < 0 || (m === 0 && aujourdHui.getDate() < dob.getDate())) {
+
+        age--;
+
+      }
+
+      if (age < 18) {
+
+        alert("Vous devez avoir au moins 18 ans pour vous inscrire.");
+
+      } else {
+
+        alert("Formulaire validé avec succès !");
+
+        document.getElementById("formulaire").submit();
+
+      }
+
+    }
+</script>
+</head>
+<body>
+<h2>Formulaire d'inscription</h2>
+<form id="formulaire" onsubmit="verifierMajorite(event)">
+
+ <main>
+        <h2>Formulaire d'évènement</h2>
+
+           <div class="form">
+                <label for="name">Nom</label>
+                <input type="name" name="name" id="name">
+            </div>
+
+            <div class="form">
+                <label for="name">Prénom</label>
+                <input type="name" name="name" id="name">
+            </div>
+
+            <div class="form">
+                <label for="email">Mail</label>
+                <input type="email" name="email" placeholder="Votre email" required>
+                </form>
+            </div>    
+                
+            <div class="form">
+                <label for="password">Mot de passe</label>
+                <input type="password" name="password" id="password">
+            </div>
+
+            <div class="form">
+                <label for="commentaire">Votre commentaire :</label><br>
+                <textarea id="commentaire" name="commentaire" rows="5" cols="40" placeholder="Écrivez votre commentaire ici..."></textarea><br><br>
+                <input type="submit" value="Envoyer">
+                </form>
+            </div>
+ 
+
+        </main>
+
+<p><b>Type de participant :</b></p>
+<input type="radio" id="etudiant" name="participant" value="Etudiant" required>
+<label for="etudiant">Étudiant</label><br>
+<input type="radio" id="pro" name="participant" value="Professionnel">
+<label for="pro">Professionnel</label><br>
+<input type="radio" id="retraite" name="participant" value="Retraité">
+<label for="retraite">Retraité</label><br><br>
+
+<label for="regime"><b>Régime alimentaire :</b></label><br>
+<select id="regime" name="regime" required>
+<option value="standard">Standard</option>
+<option value="vegetarien">Végétarien</option>
+<option value="vegan">Vegan</option>
+<option value="sansgluten">Sans gluten</option>
+</select><br><br>
+
+<p><b>Hébergement souhaité :</b></p>
+<input type="radio" id="aucun" name="hebergement" value="Aucun" required>
+<label for="aucun">Aucun</label><br>
+<input type="radio" id="hotel" name="hebergement" value="Hotel">
+<label for="hotel">Hôtel</label><br>
+<input type="radio" id="camping" name="hebergement" value="Camping">
+<label for="camping">Camping</label><br><br>
+
+<label for="accompagnants"><b>Nombre d’accompagnants :</b></label><br>
+<input type="number" id="accompagnants" name="accompagnants" min="0" max="5" value="0"><br><br>
+
+<label for="dob"><b>Date de naissance :</b></label><br>
+<input type="date" id="dob" name="dob" required><br><br>
+
+<input type="submit" value="Envoyer">
+</form>
+</body>
+</html>
+ 
