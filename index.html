@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix - Votre plateforme de streaming</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header class="header" role="banner">
+        <nav class="navbar" aria-label="Navigation principale">
+            <div class="nav-container">
+            
+                <div class="logo">
+                    <a href="#" aria-label="StreamFlix - Accueil">
+                        <h1>StreamFlix</h1>
+                    </a>
+                </div>
+
+        
+                <ul class="nav-menu" role="menubar">
+                    <li role="none">
+                        <a href="#" role="menuitem" class="nav-link active">Accueil</a>
+                    </li>
+                    <li role="none">
+                        <a href="#" role="menuitem" class="nav-link">Films</a>
+                    </li>
+                    <li role="none">
+                        <a href="#" role="menuitem" class="nav-link">Séries</a>
+                    </li>
+                    <li role="none">
+                        <a href="#" role="menuitem" class="nav-link">Ma Liste</a>
+                    </li>
+                </ul>
+
+            
+                <div class="user-zone">
+                
+                    <form class="search-form" role="search">
+                        <input 
+                            type="search" 
+                            placeholder="Rechercher..." 
+                            class="search-input"
+                            aria-label="Rechercher des films et séries"
+                        >
+                        <button type="submit" class="search-btn" aria-label="Lancer la recherche">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                        </button>
+                    </form>
+
+                
+                    <div class="profile-menu">
+                        <button class="profile-btn" aria-label="Menu utilisateur" aria-expanded="false">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </button>
+                        <div class="profile-dropdown">
+                            <a href="#" class="dropdown-item">Mon Profil</a>
+                            <a href="#" class="dropdown-item">Paramètres</a>
+                            <a href="#" class="dropdown-item">Se connecter</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+      
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-background">
+                <img 
+                    src="https://images.unsplash.com/photo-1489599512696-0b296b636371?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" 
+                    alt="Scène dramatique du film Inception avec des gratte-ciels qui se plient dans un rêve"
+                    class="hero-image"
+                >
+                <div class="hero-overlay"></div>
+            </div>
+            
+            <div class="hero-content">
+                <h2 id="hero-title" class="hero-title">Inception</h2>
+                <div class="hero-meta">
+                    <span class="year">2010</span>
+                    <span class="duration">2h28</span>
+                    <span class="rating">★ 4.5/5</span>
+                    <div class="genres">
+                        <span class="genre">Sci-Fi</span>
+                        <span class="genre">Thriller</span>
+                    </div>
+                </div>
+                <p class="hero-description">
+                    Un voleur qui s'infiltre dans les rêves des autres pour voler leurs secrets découvre qu'il doit réaliser l'impossible : planter une idée plutôt que de la voler.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <polygon points="5,3 19,12 5,21" fill="currentColor"></polygon>
+                        </svg>
+                        Lecture
+                    </button>
+                    <button class="btn btn-secondary">Plus d'infos</button>
+                    <button class="btn btn-outline" aria-label="Ajouter Inception à ma liste">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                        Ma Liste
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    
+        <section class="content-sections">
+    
+            <div class="content-row" aria-labelledby="trending-title">
+                <h3 id="trending-title" class="section-title">Tendances actuelles</h3>
+                <div class="movies-grid" role="list">
+                    <article class="movie-card" role="listitem">
+                        <img 
+                            src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="The Dark Knight - Affiche du film"
+                            class="movie-poster"
+                        >
+                        <div class="movie-info">
+                            <h4 class="movie-title">The Dark Knight</h4>
+                            <div class="movie-meta">
+                                <span class="year">2008</span>
+                                <span class="duration">2h32</span>
+                                <span class="rating">★ 4.8/5</span>
+                            </div>
+                            <div class="movie-genres">
+                                <span class="genre">Action</span>
+                                <span class="genre">Crime</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <img 
+                            src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="Interstellar - Affiche du film"
+                            class="movie-poster"
+                        >
+                        <div class="movie-info">
+                            <h4 class="movie-title">Interstellar</h4>
+                            <div class="movie-meta">
+                                <span class="year">2014</span>
+                                <span class="duration">2h49</span>
+                                <span class="rating">★ 4.7/5</span>
+                            </div>
+                            <div class="movie-genres">
+                                <span class="genre">Sci-Fi</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <img 
+                            src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="Pulp Fiction - Affiche du film"
+                            class="movie-poster"
+                        >
+                        <div class="movie-info">
+                            <h4 class="movie-title">Pulp Fiction</h4>
+                            <div class="movie-meta">
+                                <span class="year">1994</span>
+                                <span class="duration">2h34</span>
+                                <span class="rating">★ 4.6/5</span>
+                            </div>
+                            <div class="movie-genres">
+                                <span class="genre">Crime</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+        
+            <div class="content-row" aria-labelledby="recommended-title">
+                <h3 id="recommended-title" class="section-title">Recommandés pour vous</h3>
+                <div class="movies-grid" role="list">
+                    <article class="movie-card" role="listitem">
+                        <img 
+                            src="https://images.unsplash.com/photo-1489599512696-0b296b636371?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="Inception - Affiche du film"
+                            class="movie-poster"
+                        >
+                        <div class="movie-info">
+                            <h4 class="movie-title">Inception</h4>
+                            <div class="movie-meta">
+                                <span class="year">2010</span>
+                                <span class="duration">2h28</span>
+                                <span class="rating">★ 4.5/5</span>
+                            </div>
+                            <div class="movie-genres">
+                                <span class="genre">Sci-Fi</span>
+                                <span class="genre">Thriller</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <img 
+                            src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="The Matrix - Affiche du film"
+                            class="movie-poster"
+                        >
+                        <div class="movie-info">
+                            <h4 class="movie-title">The Matrix</h4>
+                            <div class="movie-meta">
+                                <span class="year">1999</span>
+                                <span class="duration">2h16</span>
+                                <span class="rating">★ 4.5/5</span>
+                            </div>
+                            <div class="movie-genres">
+                                <span class="genre">Action</span>
+                                <span class="genre">Sci-Fi</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <img 
+                            src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="Forrest Gump - Affiche du film"
+                            class="movie-poster"
+                        >
+                        <div class="movie-info">
+                            <h4 class="movie-title">Forrest Gump</h4>
+                            <div class="movie-meta">
+                                <span class="year">1994</span>
+                                <span class="duration">2h22</span>
+                                <span class="rating">★ 4.4/5</span>
+                            </div>
+                            <div class="movie-genres">
+                                <span class="genre">Drama</span>
+                                <span class="genre">Romance</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+           
+            <div class="content-row" aria-labelledby="new-title">
+                <h3 id="new-title" class="section-title">Nouveautés</h3>
+                <div class="movies-grid" role="list">
+                    <article class="movie-card" role="listitem">
+                        <img 
+                            src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="Interstellar - Affiche du film"
+                            class="movie-poster"
+                        >
+                        <div class="movie-info">
+                            <h4 class="movie-title">Interstellar</h4>
+                            <div class="movie-meta">
+                                <span class="year">2014</span>
+                                <span class="duration">2h49</span>
+                                <span class="rating">★ 4.7/5</span>
+                            </div>
+                            <div class="movie-genres">
+                                <span class="genre">Sci-Fi</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <img 
+                            src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="The Dark Knight - Affiche du film"
+                            class="movie-poster"
+                        >
+                        <div class="movie-info">
+                            <h4 class="movie-title">The Dark Knight</h4>
+                            <div class="movie-meta">
+                                <span class="year">2008</span>
+                                <span class="duration">2h32</span>
+                                <span class="rating">★ 4.8/5</span>
+                            </div>
+                            <div class="movie-genres">
+                                <span class="genre">Action</span>
+                                <span class="genre">Crime</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <img 
+                            src="https://images.unsplash.com/photo-1489599512696-0b296b636371?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="Inception - Affiche du film"
+                            class="movie-poster"
+                        >
+                        <div class="movie-info">
+                            <h4 class="movie-title">Inception</h4>
+                            <div class="movie-meta">
+                                <span class="year">2010</span>
+                                <span class="duration">2h28</span>
+                                <span class="rating">★ 4.5/5</span>
+                            </div>
+                            <div class="movie-genres">
+                                <span class="genre">Sci-Fi</span>
+                                <span class="genre">Thriller</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  
+    <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Aide</h4>
+                <ul>
+                    <li><a href="#">Centre d'aide</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Légal</h4>
+                <ul>
+                    <li><a href="#">Mentions légales</a></li>
+                    <li><a href="#">Conditions d'utilisation</a></li>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 StreamFlix. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
